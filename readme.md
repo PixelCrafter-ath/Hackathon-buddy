@@ -4,6 +4,69 @@
 
 A full-stack MERN platform that intelligently matches hackathon participants with the right teammates, projects, and now **live hackathons across platforms**.
 
+## 👤 Developer
+
+**Atharva Randive**  
+📧 atharvarandive28@gmail.com  
+📞 +91 9579260830  
+🔗 [GitHub](https://github.com/PixelCrafter-ath)
+
+### Education
+
+- Dr. D. Y. Patil College of Engineering, Kolhapur, Maharashtra, India
+- B.Tech in Computer Science and Engineering
+- CGPA: 8.5/10
+- 2024–2028 (Expected)
+
+### Technical Skills
+
+- **Programming:** C++, JavaScript, TypeScript, Python, SQL, HTML, CSS
+- **Backend & APIs:** Node.js, Express.js, Flask, REST APIs, API Design, Apache Tomcat 9, Authentication & Authorization
+- **Frontend:** React.js, Vite
+- **Databases & Caching:** SQLite, PostgreSQL, MongoDB, MongoDB Atlas, Supabase, S3, Redis
+- **Cloud & Deployment:** IBM Cloud, AWS, Microsoft Azure, Docker, Vercel, Render
+- **API Testing & Security:** Burp Suite, Shannon, API Security Testing
+- **Developer Tools:** Git, GitHub, VS Code, Eclipse IDE
+- **Networking:** Cisco Packet Tracer, TCP/IP, Computer Networks
+- **Core CS:** Data Structures & Algorithms, Object-Oriented Programming (C++), Operating Systems, DBMS, System Design
+
+### Projects
+
+#### NODIQ-X — Microstructure Intelligence
+
+**Technologies:** Python, Flask, OpenCV, NumPy, React, SQLite, PostgreSQL
+
+- Developed an automated image-analysis platform for ductile cast iron using adaptive segmentation, contour filtering and particle morphology to calculate nodularity under ISO 945-4 and JIS G 5502.
+- Integrated a MATRIX VISION microscope camera through a local camera agent with live preview, full-resolution capture and a unified analysis pipeline for uploaded and captured images.
+- Implemented REST APIs, asynchronous analysis, authentication, session management and persistent analysis history; verified capture/upload parity with identical analysis results.
+- Validated the analysis engine with 293 passing tests and camera integration with 20 passing camera-only tests.
+
+#### SecureVault — Digital Forensics & Evidence Integrity
+
+**Technologies:** JavaScript, React, Node.js, ESP32, RFID, MQTT (planned)
+
+- Developed a forensic evidence-management web application with separate administrator and investigator dashboards, device status and audit-log workflows.
+- Designed a security architecture incorporating role- and attribute-based access control, staged authentication, RFID verification and SHA-256 evidence integrity checks.
+- Collaborated in a five-member hackathon team on a portable forensic write-blocker prototype, focusing on software and hardware integration design.
+
+#### MyProctor.ai — AI-Powered Examination & Intelligent Proctoring System
+
+**Technologies:** Python, Flask, Redis, OpenCV, MediaPipe, YOLOv3, Electron.js
+
+- Developed an AI-powered examination platform featuring facial authentication, liveness detection, gaze tracking and real-time suspicious activity monitoring.
+- Implemented event-driven backend components incorporating Redis, circuit breakers, backpressure management, session handling and risk-based assessment.
+- Integrated AI-based question generation, automated proctoring logs, examination management and a secure desktop environment with anti-cheating mechanisms.
+
+### Achievements & Certifications
+
+- IBM Cloud Computing Course Certification
+- HackerRank SQL Certification
+- LeetCode: 101+ problems solved; actively practising Data Structures & Algorithms
+
+### Languages
+
+English | Marathi | Hindi | Japanese (JLPT N4 preparation) | German
+
 ---
 📸 UI Preview
 🏠 Dashboard
