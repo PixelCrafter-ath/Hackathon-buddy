@@ -6,10 +6,11 @@ A full-stack MERN platform that intelligently matches hackathon participants wit
 
 ## 👤 Developer
 
-**Atharva Randive**  
-📧 atharvarandive28@gmail.com  
-📞 +91 9579260830  
-🔗 [GitHub](https://github.com/PixelCrafter-ath)
+**Atharva Randive**
+
+- 📧 atharvarandive28@gmail.com
+- 📞 +91 9579260830
+- 🔗 [GitHub](https://github.com/PixelCrafter-ath)
 
 ### Education
 
